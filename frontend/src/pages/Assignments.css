@@ -1,0 +1,54 @@
+.badge {
+  display: inline-block;
+  padding: 0.2rem 0.5rem;
+  font-size: 0.75rem;
+  border-radius: 4px;
+  background: #e2e8f0;
+  color: #4a5568;
+}
+
+.badge.success {
+  background: #c6f6d5;
+  color: #276749;
+}
+
+.assignment-detail {
+  max-width: 640px;
+}
+
+.assignment-detail .instructions pre {
+  white-space: pre-wrap;
+  background: #f7fafc;
+  padding: 0.75rem;
+  border-radius: 6px;
+  margin: 0.5rem 0;
+  font-size: 0.875rem;
+}
+
+.submit-section {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.submissions-list {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.submissions-list h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+}
+
+.grade-inline {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.grade-inline input {
+  border: 1px solid #e2e8f0;
+  border-radius: 4px;
+}

@@ -1,0 +1,24 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+.modal .btn-ghost {
+  color: #4a5568;
+  background: #f7fafc;
+  border: 1px solid #e2e8f0;
+}
+
+.modal .btn-ghost:hover {
+  background: #edf2f7;
+  color: #1a202c;
+}
